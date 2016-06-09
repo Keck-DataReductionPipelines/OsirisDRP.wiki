@@ -1,3 +1,13 @@
 # Pipeline Development and Testing Efforts
 
-Meetings
+Test Results:
+* Quantified Flux Mis-assignment (Kelly)
+* Quantified Spatial Rippling (Tuan?)
+* Flux Conservation (Sam)
+* Larger PSF Estimation (Anna, Kelly)
+
+
+Meetings:
+* [2016-06-09](https://drive.google.com/open?id=0B_YkzZoUSrX-RGNqdHpOeEEzSHc)
+
+
