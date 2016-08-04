@@ -8,6 +8,6 @@ Test Results:
 
 
 Meetings:
+* [2016-08-04](https://drive.google.com/open?id=0B_YkzZoUSrX-elpkZzNkVnNiYkk)
 * [2016-06-09](https://drive.google.com/open?id=0B_YkzZoUSrX-RGNqdHpOeEEzSHc)
-
 
