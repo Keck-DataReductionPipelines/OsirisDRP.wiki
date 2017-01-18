@@ -5,6 +5,7 @@ Test Results:
 * Quantified Spatial Rippling (Tuan?)
 * Flux Conservation (Sam)
 * Larger PSF Estimation (Anna, Kelly)
+* Cosmic ray module
 
 
 Meetings:
