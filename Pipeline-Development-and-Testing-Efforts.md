@@ -5,7 +5,7 @@ Test Results:
 * Quantified Spatial Rippling (Tuan?)
 * Flux Conservation (Sam)
 * Larger PSF Estimation (Anna, Kelly)
-* Cosmic ray module
+* [Cosmic ray module](https://github.com/Keck-DataReductionPipelines/OsirisDRP/wiki/Tests:-cosmic-ray-module)
 
 
 Meetings:
