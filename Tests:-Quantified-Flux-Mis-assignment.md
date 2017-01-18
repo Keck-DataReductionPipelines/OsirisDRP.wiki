@@ -10,7 +10,7 @@ In the single-column arc, integrate the flux in an emission line in a given illu
 
 As an example, a single-column arc (Kbb/50 mas) taken in April 2015 showed that roughly 71% of the flux was properly assigned. A single-column arc (also Kbb/50 mas) taken in March 2016 (after a detector upgrade) showed that roughly 78% of the flux was properly assigned, using the same emission line as for the April 2015 calculation.
 
-Example single column arc lamp from April 2015:
+Example spaxels (illuminated plus the dark spaxels on either side) in a single column arc lamp from April 2015:
 ![](https://cloud.githubusercontent.com/assets/2926089/22054566/4e0374f2-dcfa-11e6-9d8a-15a91229b1a6.png)
 
 # The code
