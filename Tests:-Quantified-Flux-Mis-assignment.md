@@ -10,7 +10,7 @@ In the single-column arc, integrate the flux in an emission line in a given illu
 
 As an example, a single-column arc (Kbb/50 mas) taken in April 2015 showed that roughly 71% of the flux was properly assigned. A single-column arc (also Kbb/50 mas) taken in March 2016 (after a detector upgrade) showed that roughly 78% of the flux was properly assigned, using the same emission line as for the April 2015 calculation.
 
-![Three panels. Top: unilluminated spaxel showing flux. Middle: illuminated spaxel showing less flux than it should. Bottom: unilluminated spaxel showing flux.](https://drive.google.com/file/d/0B_h2QCnp8eisLUFQZ0hPbE1vLVE/view?usp=sharing)
+![](https://drive.google.com/file/d/0B_h2QCnp8eisLUFQZ0hPbE1vLVE/view?usp=sharing)
 
 # The code
 A short IDL script, misflux_single.pro, is provided to run the above test. Provide the reduced single-column arc cube and the refchannel, or the spectral channel at the center of the emission line to be tested. An optional keyword, /plotflux, can be turned on to show how the routine is integrating the properly assigned flux.
