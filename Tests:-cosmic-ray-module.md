@@ -9,3 +9,12 @@ And the bad pixel mask, from the same and showing the same region of the 2D dete
 
 This clipping of bright emission lines propagates into the reduced cube spectra. Below is the cube produced from the above data. The top section shows a channel map of the entire cube, centered on the peak of a bright emission line. The bottom section shows the spectrum at a single spaxel (indicated in green in the channel map). The peak of the emission line has been removed by the Clean Cosmic Ray:
 ![](https://cloud.githubusercontent.com/assets/2926089/22057476/ea416186-dd08-11e6-86ec-e01c25c7acff.png)
+
+Clean Cosmic Ray also clips some sky lines (though not as badly as arc lamp lines, in general). This propagates into increased noise and residuals after scaled sky subtraction, as the sky lines are not removed properly.
+
+# Quantifying the problem
+The emission line flux clipped by Clean Cosmic Ray is placed in other spaxels and wavelength channels by the spatial rectification code. This can be quantified using the [flux misassignment code](https://github.com/Keck-DataReductionPipelines/OsirisDRP/wiki/Tests:-Quantified-Flux-Mis-assignment). For the above data set, a cube that has had Clean Cosmic Ray performed shows roughly 75% of flux in the correct spaxel and wavelength channel. By turning off that module and keeping everything else the same during the reduction, that increases to 86% of flux assigned correctly. Overall, for 2016 (and onwards) arc lamp data, turning off the Clean Cosmic Ray module results in roughly 10 percentage points improvement in the flux misassignment. 
+
+For 2012 - 2015 data, turning off the Clean Cosmic Ray module produces a roughly 2 percentage point improvement in flux misassignment in arc lamp data.
+
+Clean Cosmic Ray's effect on sky lines and the resulting poor sky subtraction has not yet been quantified.
